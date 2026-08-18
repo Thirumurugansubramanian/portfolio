@@ -1,0 +1,135 @@
+.hero {
+  position: relative;
+  min-height: 100svh;
+  padding-top: 140px !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: none !important;
+  overflow: hidden;
+}
+
+.hero-scene {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 40%, transparent 0%, rgba(10, 14, 20, 0.4) 55%, var(--bg) 92%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: var(--container);
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 var(--edge);
+}
+
+.hero-title {
+  font-size: clamp(42px, 8vw, 92px);
+  margin-top: 14px;
+  max-width: 16ch;
+}
+
+.hero-role {
+  margin-top: 18px;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  color: var(--cyan);
+  text-transform: uppercase;
+}
+
+.hero-tagline {
+  margin-top: 22px;
+  max-width: 46ch;
+  font-size: 17px;
+  color: var(--text-dim);
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 40px;
+}
+
+.hero-stats {
+  position: relative;
+  z-index: 2;
+  max-width: var(--container);
+  width: 100%;
+  margin: 72px auto 0;
+  padding: 24px var(--edge) 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--line);
+}
+
+.hero-stat {
+  padding: 4px 20px 4px 0;
+  border-left: 1px solid var(--line);
+  padding-left: 20px;
+}
+
+.hero-stat:first-child {
+  border-left: none;
+  padding-left: 0;
+}
+
+.hero-stat-value {
+  font-size: clamp(22px, 2.6vw, 30px);
+  color: var(--text);
+}
+
+.hero-stat-value span {
+  font-size: 14px;
+  color: var(--text-faint);
+  margin-left: 2px;
+}
+
+.hero-stat-label {
+  margin-top: 6px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.hero-scroll {
+  position: absolute;
+  bottom: 28px;
+  right: var(--edge);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: var(--text-faint);
+}
+
+.hero-scroll-line {
+  width: 1px;
+  height: 34px;
+  background: linear-gradient(var(--cyan), transparent);
+}
+
+@media (max-width: 720px) {
+  .hero-stats {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 24px;
+  }
+  .hero-stat:nth-child(3) {
+    border-left: none;
+    padding-left: 0;
+  }
+  .hero-scroll {
+    display: none;
+  }
+}

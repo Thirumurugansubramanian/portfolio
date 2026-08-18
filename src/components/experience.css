@@ -1,0 +1,80 @@
+.exp-card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  padding: 40px;
+}
+
+.exp-side {
+  border-right: 1px solid var(--line);
+  padding-right: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.exp-side h3 {
+  font-size: 24px;
+  margin-top: 4px;
+}
+
+.exp-company {
+  font-size: 13px;
+  color: var(--cyan);
+}
+
+.exp-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.exp-main {
+  padding-left: 40px;
+}
+
+.exp-summary {
+  font-size: 16.5px;
+  color: var(--text);
+  max-width: 62ch;
+}
+
+.exp-points {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.exp-points li {
+  display: flex;
+  gap: 16px;
+  font-size: 14.5px;
+  color: var(--text-dim);
+  line-height: 1.7;
+}
+
+.exp-points-idx {
+  flex-shrink: 0;
+  color: var(--text-faint);
+  font-size: 12px;
+  padding-top: 2px;
+}
+
+@media (max-width: 860px) {
+  .exp-card {
+    grid-template-columns: 1fr;
+    padding: 28px;
+  }
+  .exp-side {
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+    padding-right: 0;
+    padding-bottom: 24px;
+  }
+  .exp-main {
+    padding-left: 0;
+    padding-top: 24px;
+  }
+}
