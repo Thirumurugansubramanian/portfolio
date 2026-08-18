@@ -10,9 +10,9 @@ export const profile = {
   email: "thirumurugansubramanian2007@gmail.com",
   phone: "+91 9025840983",
   socials: {
-    linkedin: "https://www.linkedin.com/in/thirumurugan-subramanian",
-    github: "https://github.com/Thirumurugan",
-    leetcode: "https://leetcode.com/Thirumurugan",
+    linkedin: "https://www.linkedin.com/in/thirumurugan-subramanian-aa5583389/",
+    github: "https://github.com/Thirumurugansubramanian",
+    leetcode: "https://leetcode.com/u/Thiru_murugan/git",
   },
 };
 
